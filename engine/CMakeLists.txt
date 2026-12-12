@@ -11,10 +11,17 @@ option(CHESSLAB_USE_SYSTEM_GTEST "Use a pre-installed GoogleTest package" OFF)
 
 add_library(chess_engine STATIC
     src/board/board.cpp
+    src/evaluation/evaluation.cpp
+    src/evaluation/king_safety.cpp
+    src/evaluation/mobility.cpp
+    src/evaluation/pawn_structure.cpp
+    src/evaluation/piece_square_tables.cpp
+    src/evaluation/positional_bonuses.cpp
     src/movegen/attacks.cpp
     src/movegen/legal.cpp
     src/movegen/movegen.cpp
     src/perft/perft.cpp
+    src/search/search.cpp
     src/utils/square.cpp
 )
 
@@ -53,9 +60,11 @@ if(CHESSLAB_BUILD_TESTS)
 
     add_executable(chess_engine_tests
         tests/board_tests.cpp
+        tests/evaluation_tests.cpp
         tests/legal_tests.cpp
         tests/movegen_tests.cpp
         tests/perft_tests.cpp
+        tests/search_tests.cpp
     )
     target_link_libraries(chess_engine_tests PRIVATE chess_engine GTest::gtest_main)
 

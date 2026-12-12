@@ -14,12 +14,22 @@ pnpm-debug.log*
 # CMake / native engine build output
 engine/build/
 engine/out/
+build/
+out/
 cmake-build-*/
 CMakeFiles/
 CMakeCache.txt
 cmake_install.cmake
 CTestTestfile.cmake
 compile_commands.json
+Testing/
+
+# CMake-generated project files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.ninja
+build.ninja
 
 # Visual Studio / MSVC generated files
 .vs/
@@ -28,3 +38,11 @@ compile_commands.json
 *.VC.db
 *.pdb
 *.ilk
+
+# Coverage and temporary tooling output
+coverage/
+.cache/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
