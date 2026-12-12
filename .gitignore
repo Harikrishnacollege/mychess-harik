@@ -10,3 +10,21 @@ dist-ssr/
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+
+# CMake / native engine build output
+engine/build/
+engine/out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+
+# Visual Studio / MSVC generated files
+.vs/
+*.suo
+*.user
+*.VC.db
+*.pdb
+*.ilk
